@@ -4,12 +4,10 @@
   "description": "",
   "main": "server.js",
   "type": "module",
-  "scripts": {
-    "postinstall": "npx prisma generate",
-    "start": "prisma generate && node server.js",
-    "server": "nodemon server.js"
-   
-  },
+ "scripts": {
+  "postinstall": "prisma generate",
+  "build": "prisma generate"
+},
   "keywords": [],
   "author": "",
   "license": "ISC",
